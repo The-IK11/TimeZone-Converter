@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../models/flight_timezone_model.dart';
+import '../widgets/animated_app_bar.dart';
 
 class TimeZoneConverterScreen extends StatefulWidget {
   const TimeZoneConverterScreen({super.key});
@@ -68,6 +69,7 @@ class _TimeZoneConverterScreenState extends State<TimeZoneConverterScreen>
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: const Color(0xFF1A1A1A),
+      appBar: const AnimatedAppBar(),
       body: SafeArea(
         child: SingleChildScrollView(
           child: Padding(
